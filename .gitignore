@@ -1,0 +1,10 @@
+# Third-party source data (redistribution rights not verified)
+data/raw/*.csv
+data/processed/*.csv
+data/reference/*.csv
+
+# Local files
+.DS_Store
+Thumbs.db
+.env
+*.pbix.tmp
