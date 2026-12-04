@@ -1,0 +1,172 @@
+[
+  {
+    "name": "video_id",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "title",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "title_length",
+    "type": "INTEGER",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "has_caps_title",
+    "type": "INTEGER",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "has_emoji_title",
+    "type": "INTEGER",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "has_question_title",
+    "type": "INTEGER",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "channel_name",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "subscriber_count",
+    "type": "INTEGER",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "channel_verified",
+    "type": "INTEGER",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "category",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "publish_date",
+    "type": "DATE",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "trending_date",
+    "type": "DATE",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "days_to_trend",
+    "type": "INTEGER",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "year",
+    "type": "INTEGER",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "month",
+    "type": "INTEGER",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "day_of_week",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "trending_country",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "language",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "duration_seconds",
+    "type": "INTEGER",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "views",
+    "type": "INTEGER",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "likes",
+    "type": "INTEGER",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "dislikes",
+    "type": "INTEGER",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "comments",
+    "type": "INTEGER",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "like_view_ratio_pct",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "comment_view_ratio_pct",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "engagement_score",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "tags",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "tag_count",
+    "type": "INTEGER",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "description_length",
+    "type": "INTEGER",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "has_links_description",
+    "type": "INTEGER",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "clickbait_score",
+    "type": "FLOAT",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "comments_enabled",
+    "type": "INTEGER",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "caption_available",
+    "type": "INTEGER",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "made_for_kids",
+    "type": "INTEGER",
+    "mode": "NULLABLE"
+  }
+]
